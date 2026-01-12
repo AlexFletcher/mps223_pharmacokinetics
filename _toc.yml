@@ -1,0 +1,14 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro
+chapters:
+- file: 1-single-iv-bolus-dose
+- file: 2-repeated-iv-bolus-doses
+- file: 3-single-oral-dose
+- file: 4-repeated-oral-doses
+- file: 5-two-compartment-bolus-model
+- file: 6-single-iv-infusion
+- file: 7-repeated-iv-infusions
+- file: what-next
